@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>YuGo Lektionen Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <img src="yugo.png" alt="Yu the Owl" class="logo">
+        <h1>Wochenziel: 30 Lektionen</h1>
+        <div class="days">
+            <div class="day-group" id="mo-sa">
+                <h2>Mo–Sa</h2>
+                <div class="checkboxes" id="weekday-lessons"></div>
+            </div>
+            <div class="day-group" id="sonntag">
+                <h2>Sonntag</h2>
+                <div class="checkboxes" id="sunday-lessons"></div>
+            </div>
+        </div>
+        <div id="status"></div>
+        <button onclick="resetWeek()">Neue Woche starten</button>
+        <audio id="check-sound" src="check.mp3" preload="auto"></audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

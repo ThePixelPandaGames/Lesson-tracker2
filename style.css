@@ -1,0 +1,47 @@
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fdfdfb;
+    text-align: center;
+    color: #1a1a1a;
+}
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+.logo {
+    width: 60px;
+}
+h1 {
+    color: #1e3d3a;
+}
+.day-group {
+    margin-top: 20px;
+}
+.checkboxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+label {
+    background: #e0f7f1;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+    color: #27ae60;
+}
+button {
+    margin-top: 20px;
+    background: #1e3d3a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
